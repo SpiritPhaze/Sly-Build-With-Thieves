@@ -1,3 +1,66 @@
+<p align="center">
+  <img src="YOUR-LOGO-IMAGE-URL" alt="Build with Thieves" width="300">
+</p>
+
+<h1 align="center">Sly: Build with Thieves</h1>
+
+<p align="center">
+  Build your next great heist.<br>
+  Create custom levels, play new challenges, and bring your crew together.
+</p>
+
+<p align="center">
+  <strong>
+    <a href="https://github.com/SpiritPhaze/Sly-Build-With-Thieves/releases">Download Beta</a>
+  </strong>
+  ·
+  <a href="#getting-started">Getting Started</a>
+  ·
+  <a href="#screenshots">Screenshots</a>
+  ·
+  <a href="#faq">FAQ</a>
+  ·
+  <a href="https://github.com/SpiritPhaze/Sly-Build-With-Thieves/issues">Report a Bug</a>
+  ·
+  <a href="YOUR-DISCORD-INVITE-LINK">Discord</a>
+</p>
+
+<p align="center">
+  Windows 10/11 · 64-bit · Your own Sly 2 USA PS2 ISO required
+</p>
+
+## Screenshots
+
+<!-- Add your screenshots here. -->
+
+## FAQ
+
+### Is this an official Sly Cooper game?
+
+No. Build with Thieves is an unofficial fan project.
+
+### Do I need SafeHouse installed?
+
+No. This beta handles its own setup.
+
+### Do I need a game ISO?
+
+Yes. Initial setup requires your own Sly 2: Band of Thieves USA PS2 ISO. Game assets are extracted locally.
+
+Please do not request or share ISO download links.
+
+### How do updates work?
+
+Open Build with Thieves.exe. When an update is available, the launcher offers Update now or Later.
+
+### Will updating erase my creations or progress?
+
+Normal updates preserve your saves, creations, purchases and extracted assets. Backing up important creations is still recommended during beta testing.
+
+### Where do I report bugs?
+
+Use this repository’s Issues page. Include your beta version, what happened, steps to reproduce it, and a screenshot or video when possible.
+
 # Sly: Build with Thieves
 
 ### Build your next great heist.
