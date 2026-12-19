@@ -30,7 +30,8 @@
 
 ## Screenshots
 
-<!-- Add your screenshots here. -->
+<img width="1215" height="922" alt="Screenshot 2026-12-18 222707" src="https://github.com/user-attachments/assets/df8bd0c0-011d-4225-912e-5378f611b174" />
+
 
 ## FAQ
 
