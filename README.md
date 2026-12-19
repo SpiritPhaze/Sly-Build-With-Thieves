@@ -1,2 +1,93 @@
-# Build with Thieves
-Official beta downloads for Build with Thieves.
+# Sly: Build with Thieves
+
+### Build your next great heist.
+
+An unofficial Sly Cooper fan project built around creating custom levels, playing new challenges, and bringing your crew together.
+
+**[Download the Beta](https://github.com/SpiritPhaze/Sly-Build-With-Thieves/releases)** · **[Report a Bug](https://github.com/SpiritPhaze/Sly-Build-With-Thieves/issues)** · **[Suggest a Feature](https://github.com/SpiritPhaze/Sly-Build-With-Thieves/issues/new)**
+
+---
+
+## Download
+
+Open the **[Releases page](https://github.com/SpiritPhaze/Sly-Build-With-Thieves/releases)** and download the newest beta ZIP under **Assets**.
+
+Look for a file named:
+
+`BWT-Beta-[version]-windows-x64.zip`
+
+Choose the **BWT-Beta ZIP**. GitHub’s automatically generated **Source code** archives are not the game.
+
+## What You’ll Need
+
+- A Windows 10 or Windows 11 PC running 64-bit Windows.
+- Your own **Sly 2: Band of Thieves — USA PS2 ISO**.
+- Enough free space for the beta and locally extracted game assets.
+- An internet connection to download the beta and check for updates.
+
+.NET Framework 4.8 is recommended.
+
+## Getting Started
+
+1. Download the beta ZIP from **Releases**.
+2. Extract the **entire ZIP** into a writable folder. Don’t run the game from inside the ZIP.
+3. Open **Build with Thieves.exe**.
+4. When prompted, select your **Sly 2 USA PS2 ISO**.
+5. Let setup finish extracting and preparing the assets.
+6. Launch the game and start building.
+
+Keep the application files together in the extracted folder. A separate SafeHouse installation is not required.
+
+**Game assets are extracted locally from the ISO you provide. No ISO is included with the beta. Please do not request or share ISO download links here.**
+
+## Updating
+
+The launcher checks for updates when you open it.
+
+- **Update now** downloads, verifies, and installs the new beta.
+- **Later** lets you continue with your installed version.
+
+Your saves, creations, purchases, and extracted assets are preserved during updates. You do not need to extract your ISO again for a normal update.
+
+You can also run **Check for updates.cmd** to check manually. A failed update check does not prevent you from playing your installed version.
+
+## Help Test the Beta
+
+This is an actively developed beta. Expect bugs, unfinished features, and changes between releases.
+
+Useful areas to test include:
+
+- Object placement, collision, scaling, and interactions.
+- Automations, triggers, connections, and saved behavior.
+- NPC behavior and navigation.
+- Custom level saving, loading, exporting, and importing.
+- Safehouses, decor, outfits, and purchases.
+- Menus, fullscreen layouts, controls, audio, and performance.
+
+Back up creations you care about before testing a new version.
+
+## Reporting Bugs
+
+Found something broken? **[Open an issue](https://github.com/SpiritPhaze/Sly-Build-With-Thieves/issues/new)** and include:
+
+- **Beta version**
+- **What happened**
+- **What you expected**
+- **Steps to reproduce it**
+- **Screenshot or video**, if possible
+
+For crashes, visual problems, or performance issues, also include your Windows version, graphics card, and display settings.
+
+Please keep unrelated bugs in separate reports so they’re easier to track.
+
+## Suggestions
+
+Have an idea for a tool, object, feature, or improvement? Share it through **[Issues](https://github.com/SpiritPhaze/Sly-Build-With-Thieves/issues)**.
+
+Explain what you want to accomplish and how the change would help. Examples and mockups are welcome.
+
+---
+
+Created by **SpiritPhaze**, with help from our contributors and beta testers.
+
+*Build with Thieves is an unofficial fan project and is not affiliated with or endorsed by Sony Interactive Entertainment or Sucker Punch Productions.*
