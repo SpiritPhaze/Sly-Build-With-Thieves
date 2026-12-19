@@ -1,5 +1,6 @@
+
 <p align="center">
-  <img src="YOUR-LOGO-IMAGE-URL" alt="Build with Thieves" width="300">
+  <img src=<img width="1254" height="1254" alt="logo" src="https://github.com/user-attachments/assets/9b2ca0b1-87d7-4475-ac4b-d21e30bef74a" /> alt="Build with Thieves" width="300">
 </p>
 
 <h1 align="center">Sly: Build with Thieves</h1>
