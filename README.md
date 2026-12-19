@@ -1,7 +1,5 @@
-<img width="1254" height="1254" alt="logo" src="https://github.com/user-attachments/assets/f02eedad-c6ef-42d9-9206-2788d3521894" />
-
 <p align="center">
-  <img src="[PASTE-THE-URL-HERE](https://github.com/user-attachments/assets/f02eedad-c6ef-42d9-9206-2788d3521894)" alt="Build with Thieves" width="300">
+  <img src="https://github.com/user-attachments/assets/f02eedad-c6ef-42d9-9206-2788d3521894" alt="Build with Thieves" width="300">
 </p>
 
 <h1 align="center">Sly: Build with Thieves</h1>
@@ -10,7 +8,6 @@
   Build your next great heist.<br>
   Create custom levels, play new challenges, and bring your crew together.
 </p>
-
 <p align="center">
   <strong>
     <a href="https://github.com/SpiritPhaze/Sly-Build-With-Thieves/releases">Download Beta</a>
