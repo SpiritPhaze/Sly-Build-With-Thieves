@@ -21,7 +21,7 @@
   ·
   <a href="https://github.com/SpiritPhaze/Sly-Build-With-Thieves/issues">Report a Bug</a>
   ·
-  <a href="YOUR-DISCORD-INVITE-LINK">Discord</a>
+  <a href="https://discord.gg/z4hjyXYxUj">Discord</a>
 </p>
 
 <p align="center">
